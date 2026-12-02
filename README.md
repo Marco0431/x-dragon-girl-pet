@@ -12,7 +12,7 @@ A white-haired, purple-eyed dragon girl companion for ChatGPT. This repository c
     <th>动作预览 / Motion</th>
   </tr>
   <tr>
-    <td align="center"><a href="x-dragon-girl.png"><img src="x-dragon-girl.png" width="256" alt="白发紫瞳小龙娘的透明背景立绘 / Transparent dragon girl character artwork"></a></td>
+    <td align="center"><a href="x-dragon-girl.png"><img src="previews/character.png" width="256" alt="白发紫瞳小龙娘的透明背景立绘 / Transparent dragon girl character artwork"></a></td>
     <td align="center"><a href="all-states.gif"><img src="all-states.gif" width="256" alt="待机、跑动、挥手和思考等动作的循环预览 / Loop of idle, running, waving, and thinking animations"></a></td>
   </tr>
 </table>
@@ -81,7 +81,7 @@ Use raw downloads or the ZIP for a full check: Git may convert text-file line en
 ## 精灵图规格
 
 <p align="center">
-  <a href="x-dragon-girl-spritesheet-v2.png"><img src="x-dragon-girl-spritesheet-v2.png" width="480" alt="8 列 11 行的透明 Pet v2 精灵图，包含动作帧与视线方向 / Transparent Pet v2 sprite sheet with animation frames and look directions in an 8 by 11 grid"></a>
+  <a href="x-dragon-girl-spritesheet-v2.png"><img src="previews/spritesheet.png" width="480" alt="8 列 11 行的透明 Pet v2 精灵图，包含动作帧与视线方向 / Transparent Pet v2 sprite sheet with animation frames and look directions in an 8 by 11 grid"></a>
 </p>
 
 **完整布局 / Full layout：** 这里缩小展示，点击可查看原始尺寸；它是供客户端读取的精灵图。 / Shown at a reduced size; click for the original. This atlas is interpreted by a compatible client.
