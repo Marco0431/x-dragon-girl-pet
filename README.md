@@ -34,13 +34,15 @@ A white-haired, purple-eyed dragon girl companion for ChatGPT. This repository c
 2. 在支持宠物功能的 ChatGPT 账号与客户端中，按共享页提示添加到自己的宠物收藏。
 3. 从客户端的宠物收藏中选择小龙娘。无需把整张精灵图当作普通图片逐帧导入。
 
-需要使用支持宠物功能的 ChatGPT 账号与客户端。共享页面中的宠物是独立快照，仓库文件更新不代表已有收藏会自动更新。
+需要使用支持宠物功能的 ChatGPT 账号与客户端。共享页面是独立快照，可能与仓库版本不同，已有收藏不会自动更新。需要与下方动图完全对应的素材时，请下载[原版精灵图](x-dragon-girl-spritesheet-v2.png)。
 
-Open the shared pet page above and follow its instructions. A ChatGPT account and client with pet support are required. The shared pet is a snapshot; repository updates do not automatically update an existing collection entry.
+Open the shared pet page above and follow its instructions. A ChatGPT account and client with pet support are required. The shared snapshot may differ from these files. Existing collections do not update automatically. Download the [original sprite sheet](x-dragon-girl-spritesheet-v2.png) to match the previews.
 
 ## 动画预览
 
-本版优化了待机眨眼和思考动作：延长完整睁眼与闭眼的保持感，缩短半睁眼过渡。
+这里展示的是 **x小龙娘原版**。她待机时双手交叠，思考时托腮抬眼。两张 GIF 均从本仓库的精灵图逐帧导出，保留原版的动作顺序。
+
+These GIFs use the **original x小龙娘** sprite sheet in this repository. She folds her hands at rest and props her chin on one hand while thinking.
 
 <p align="center">
   <a href="look-loop.gif"><img src="look-loop.gif" width="256" alt="小龙娘 16 个视线方向的循环预览 / Preview cycling through 16 look directions"></a>
