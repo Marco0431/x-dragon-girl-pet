@@ -1,6 +1,6 @@
 # x小龙娘 · Dragon Girl ChatGPT Pet
 
-白发、紫瞳、浅紫色裙装的小龙少女。这里分享她的 ChatGPT 宠物版本、透明立绘和动画预览。
+白发、紫瞳、浅紫色裙装的小龙少女。这里分享她的 **ChatGPT 宠物轻改版**、透明立绘和动画预览。
 
 A white-haired, purple-eyed dragon girl companion for ChatGPT. This repository contains a transparent **ChatGPT Pet v2 sprite sheet**, a standalone character PNG, and animated GIF previews. Character inspiration is credited to **ZipZipPipe**; see [credits and rights](CREDITS.md) before reuse.
 
@@ -34,15 +34,15 @@ A white-haired, purple-eyed dragon girl companion for ChatGPT. This repository c
 2. 在支持宠物功能的 ChatGPT 账号与客户端中，按共享页提示添加到自己的宠物收藏。
 3. 从客户端的宠物收藏中选择小龙娘。无需把整张精灵图当作普通图片逐帧导入。
 
-需要使用支持宠物功能的 ChatGPT 账号与客户端。共享页面是独立快照，可能与仓库版本不同，已有收藏不会自动更新。需要与下方动图完全对应的素材时，请下载[原版精灵图](x-dragon-girl-spritesheet-v2.png)。
+需要使用支持宠物功能的 ChatGPT 账号与客户端。共享页面是独立快照，可能与仓库版本不同，已有收藏不会自动更新。需要与下方动图完全对应的素材时，请下载[轻改版精灵图](x-dragon-girl-spritesheet-v2.png)。
 
-Open the shared pet page above and follow its instructions. A ChatGPT account and client with pet support are required. The shared snapshot may differ from these files. Existing collections do not update automatically. Download the [original sprite sheet](x-dragon-girl-spritesheet-v2.png) to match the previews.
+Open the shared pet page above and follow its instructions. A ChatGPT account and client with pet support are required. The shared snapshot may differ from these files. Existing collections do not update automatically. Download the [lightly revised sprite sheet](x-dragon-girl-spritesheet-v2.png) to match the previews.
 
 ## 动画预览
 
-这里展示的是 **x小龙娘原版**。她待机时双手交叠，思考时托腮抬眼。两张 GIF 均从本仓库的精灵图逐帧导出，保留原版的动作顺序。
+**x小龙娘轻改版**保留原画，只调整了待机和思考两行中的 8 格。她托腮抬眼，稍作停顿，轻轻眨眼后回正。其余动作和 16 个视线方向保持不变。
 
-These GIFs use the **original x小龙娘** sprite sheet in this repository. She folds her hands at rest and props her chin on one hand while thinking.
+This edition reuses the original artwork and changes just eight cells in the idle and thinking rows. She rests her chin on one hand, pauses, blinks and returns to her starting pose. All other actions and all 16 gaze directions are unchanged.
 
 <p align="center">
   <a href="look-loop.gif"><img src="look-loop.gif" width="256" alt="小龙娘 16 个视线方向的循环预览 / Preview cycling through 16 look directions"></a>
